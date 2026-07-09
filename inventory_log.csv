@@ -1,0 +1,145 @@
+Log_ID,Month,Store_ID,Store,Category_ID,Category,Inventory_On_Hand_Units,Inventory_Value,Stockout_Days
+L0001,2026-01,S01,Store A - Downtown,C01,Grocery,2400,15600.0,2
+L0002,2026-01,S01,Store A - Downtown,C02,Electronics,259,22015.0,1
+L0003,2026-01,S01,Store A - Downtown,C03,Apparel,748,17952.0,2
+L0004,2026-01,S01,Store A - Downtown,C04,Home Goods,410,15580.0,1
+L0005,2026-01,S02,Store B - Riverside,C01,Grocery,1750,11375.0,1
+L0006,2026-01,S02,Store B - Riverside,C02,Electronics,250,21250.0,2
+L0007,2026-01,S02,Store B - Riverside,C03,Apparel,646,15504.0,1
+L0008,2026-01,S02,Store B - Riverside,C04,Home Goods,374,14212.0,2
+L0009,2026-01,S03,Store C - Hillcrest,C01,Grocery,1901,12356.5,0
+L0010,2026-01,S03,Store C - Hillcrest,C02,Electronics,294,24990.0,1
+L0011,2026-01,S03,Store C - Hillcrest,C03,Apparel,799,19176.0,2
+L0012,2026-01,S03,Store C - Hillcrest,C04,Home Goods,336,12768.0,2
+L0013,2026-01,S04,Store D - Eastgate,C01,Grocery,1873,12174.5,5
+L0014,2026-01,S04,Store D - Eastgate,C02,Electronics,215,18275.0,5
+L0015,2026-01,S04,Store D - Eastgate,C03,Apparel,570,13680.0,7
+L0016,2026-01,S04,Store D - Eastgate,C04,Home Goods,340,12920.0,5
+L0017,2026-01,S05,Store E - Westfield,C01,Grocery,1892,12298.0,0
+L0018,2026-01,S05,Store E - Westfield,C02,Electronics,242,20570.0,0
+L0019,2026-01,S05,Store E - Westfield,C03,Apparel,715,17160.0,2
+L0020,2026-01,S05,Store E - Westfield,C04,Home Goods,377,14326.0,2
+L0021,2026-01,S06,Store F - Lakeside,C01,Grocery,4077,26500.5,2
+L0022,2026-01,S06,Store F - Lakeside,C02,Electronics,524,44540.0,2
+L0023,2026-01,S06,Store F - Lakeside,C03,Apparel,1752,42048.0,0
+L0024,2026-01,S06,Store F - Lakeside,C04,Home Goods,813,30894.0,0
+L0025,2026-02,S01,Store A - Downtown,C01,Grocery,1857,12070.5,1
+L0026,2026-02,S01,Store A - Downtown,C02,Electronics,312,26520.0,2
+L0027,2026-02,S01,Store A - Downtown,C03,Apparel,794,19056.0,2
+L0028,2026-02,S01,Store A - Downtown,C04,Home Goods,402,15276.0,0
+L0029,2026-02,S02,Store B - Riverside,C01,Grocery,2187,14215.5,1
+L0030,2026-02,S02,Store B - Riverside,C02,Electronics,320,27200.0,1
+L0031,2026-02,S02,Store B - Riverside,C03,Apparel,711,17064.0,1
+L0032,2026-02,S02,Store B - Riverside,C04,Home Goods,334,12692.0,1
+L0033,2026-02,S03,Store C - Hillcrest,C01,Grocery,1968,12792.0,2
+L0034,2026-02,S03,Store C - Hillcrest,C02,Electronics,252,21420.0,2
+L0035,2026-02,S03,Store C - Hillcrest,C03,Apparel,750,18000.0,0
+L0036,2026-02,S03,Store C - Hillcrest,C04,Home Goods,417,15846.0,1
+L0037,2026-02,S04,Store D - Eastgate,C01,Grocery,1581,10276.5,4
+L0038,2026-02,S04,Store D - Eastgate,C02,Electronics,212,18020.0,8
+L0039,2026-02,S04,Store D - Eastgate,C03,Apparel,611,14664.0,7
+L0040,2026-02,S04,Store D - Eastgate,C04,Home Goods,370,14060.0,8
+L0041,2026-02,S05,Store E - Westfield,C01,Grocery,1856,12064.0,0
+L0042,2026-02,S05,Store E - Westfield,C02,Electronics,296,25160.0,0
+L0043,2026-02,S05,Store E - Westfield,C03,Apparel,785,18840.0,2
+L0044,2026-02,S05,Store E - Westfield,C04,Home Goods,384,14592.0,0
+L0045,2026-02,S06,Store F - Lakeside,C01,Grocery,4194,27261.0,2
+L0046,2026-02,S06,Store F - Lakeside,C02,Electronics,538,45730.0,1
+L0047,2026-02,S06,Store F - Lakeside,C03,Apparel,1642,39408.0,2
+L0048,2026-02,S06,Store F - Lakeside,C04,Home Goods,785,29830.0,2
+L0049,2026-03,S01,Store A - Downtown,C01,Grocery,2172,14118.0,1
+L0050,2026-03,S01,Store A - Downtown,C02,Electronics,352,29920.0,2
+L0051,2026-03,S01,Store A - Downtown,C03,Apparel,877,21048.0,2
+L0052,2026-03,S01,Store A - Downtown,C04,Home Goods,334,12692.0,0
+L0053,2026-03,S02,Store B - Riverside,C01,Grocery,2166,14079.0,2
+L0054,2026-03,S02,Store B - Riverside,C02,Electronics,247,20995.0,2
+L0055,2026-03,S02,Store B - Riverside,C03,Apparel,833,19992.0,2
+L0056,2026-03,S02,Store B - Riverside,C04,Home Goods,397,15086.0,0
+L0057,2026-03,S03,Store C - Hillcrest,C01,Grocery,2268,14742.0,2
+L0058,2026-03,S03,Store C - Hillcrest,C02,Electronics,285,24225.0,0
+L0059,2026-03,S03,Store C - Hillcrest,C03,Apparel,907,21768.0,0
+L0060,2026-03,S03,Store C - Hillcrest,C04,Home Goods,425,16150.0,1
+L0061,2026-03,S04,Store D - Eastgate,C01,Grocery,1795,11667.5,4
+L0062,2026-03,S04,Store D - Eastgate,C02,Electronics,277,23545.0,5
+L0063,2026-03,S04,Store D - Eastgate,C03,Apparel,620,14880.0,5
+L0064,2026-03,S04,Store D - Eastgate,C04,Home Goods,388,14744.0,4
+L0065,2026-03,S05,Store E - Westfield,C01,Grocery,2349,15268.5,1
+L0066,2026-03,S05,Store E - Westfield,C02,Electronics,317,26945.0,0
+L0067,2026-03,S05,Store E - Westfield,C03,Apparel,739,17736.0,2
+L0068,2026-03,S05,Store E - Westfield,C04,Home Goods,389,14782.0,1
+L0069,2026-03,S06,Store F - Lakeside,C01,Grocery,4083,26539.5,1
+L0070,2026-03,S06,Store F - Lakeside,C02,Electronics,518,44030.0,1
+L0071,2026-03,S06,Store F - Lakeside,C03,Apparel,1889,45336.0,0
+L0072,2026-03,S06,Store F - Lakeside,C04,Home Goods,825,31350.0,1
+L0073,2026-04,S01,Store A - Downtown,C01,Grocery,2003,13019.5,1
+L0074,2026-04,S01,Store A - Downtown,C02,Electronics,289,24565.0,2
+L0075,2026-04,S01,Store A - Downtown,C03,Apparel,773,18552.0,0
+L0076,2026-04,S01,Store A - Downtown,C04,Home Goods,413,15694.0,2
+L0077,2026-04,S02,Store B - Riverside,C01,Grocery,2245,14592.5,0
+L0078,2026-04,S02,Store B - Riverside,C02,Electronics,283,24055.0,2
+L0079,2026-04,S02,Store B - Riverside,C03,Apparel,806,19344.0,2
+L0080,2026-04,S02,Store B - Riverside,C04,Home Goods,334,12692.0,1
+L0081,2026-04,S03,Store C - Hillcrest,C01,Grocery,2132,13858.0,0
+L0082,2026-04,S03,Store C - Hillcrest,C02,Electronics,281,23885.0,1
+L0083,2026-04,S03,Store C - Hillcrest,C03,Apparel,821,19704.0,1
+L0084,2026-04,S03,Store C - Hillcrest,C04,Home Goods,382,14516.0,0
+L0085,2026-04,S04,Store D - Eastgate,C01,Grocery,1835,11927.5,6
+L0086,2026-04,S04,Store D - Eastgate,C02,Electronics,260,22100.0,6
+L0087,2026-04,S04,Store D - Eastgate,C03,Apparel,653,15672.0,5
+L0088,2026-04,S04,Store D - Eastgate,C04,Home Goods,302,11476.0,5
+L0089,2026-04,S05,Store E - Westfield,C01,Grocery,2046,13299.0,2
+L0090,2026-04,S05,Store E - Westfield,C02,Electronics,315,26775.0,0
+L0091,2026-04,S05,Store E - Westfield,C03,Apparel,936,22464.0,2
+L0092,2026-04,S05,Store E - Westfield,C04,Home Goods,313,11894.0,1
+L0093,2026-04,S06,Store F - Lakeside,C01,Grocery,4352,28288.0,0
+L0094,2026-04,S06,Store F - Lakeside,C02,Electronics,567,48195.0,1
+L0095,2026-04,S06,Store F - Lakeside,C03,Apparel,1745,41880.0,0
+L0096,2026-04,S06,Store F - Lakeside,C04,Home Goods,813,30894.0,0
+L0097,2026-05,S01,Store A - Downtown,C01,Grocery,2173,14124.5,0
+L0098,2026-05,S01,Store A - Downtown,C02,Electronics,272,23120.0,2
+L0099,2026-05,S01,Store A - Downtown,C03,Apparel,758,18192.0,0
+L0100,2026-05,S01,Store A - Downtown,C04,Home Goods,359,13642.0,2
+L0101,2026-05,S02,Store B - Riverside,C01,Grocery,2023,13149.5,2
+L0102,2026-05,S02,Store B - Riverside,C02,Electronics,235,19975.0,0
+L0103,2026-05,S02,Store B - Riverside,C03,Apparel,755,18120.0,1
+L0104,2026-05,S02,Store B - Riverside,C04,Home Goods,334,12692.0,0
+L0105,2026-05,S03,Store C - Hillcrest,C01,Grocery,1903,12369.5,0
+L0106,2026-05,S03,Store C - Hillcrest,C02,Electronics,234,19890.0,1
+L0107,2026-05,S03,Store C - Hillcrest,C03,Apparel,861,20664.0,1
+L0108,2026-05,S03,Store C - Hillcrest,C04,Home Goods,321,12198.0,2
+L0109,2026-05,S04,Store D - Eastgate,C01,Grocery,2036,13234.0,4
+L0110,2026-05,S04,Store D - Eastgate,C02,Electronics,226,19210.0,4
+L0111,2026-05,S04,Store D - Eastgate,C03,Apparel,553,13272.0,5
+L0112,2026-05,S04,Store D - Eastgate,C04,Home Goods,269,10222.0,8
+L0113,2026-05,S05,Store E - Westfield,C01,Grocery,2101,13656.5,2
+L0114,2026-05,S05,Store E - Westfield,C02,Electronics,239,20315.0,0
+L0115,2026-05,S05,Store E - Westfield,C03,Apparel,756,18144.0,2
+L0116,2026-05,S05,Store E - Westfield,C04,Home Goods,339,12882.0,1
+L0117,2026-05,S06,Store F - Lakeside,C01,Grocery,3444,22386.0,1
+L0118,2026-05,S06,Store F - Lakeside,C02,Electronics,525,44625.0,0
+L0119,2026-05,S06,Store F - Lakeside,C03,Apparel,1160,27840.0,0
+L0120,2026-05,S06,Store F - Lakeside,C04,Home Goods,725,27550.0,0
+L0121,2026-06,S01,Store A - Downtown,C01,Grocery,1882,12233.0,0
+L0122,2026-06,S01,Store A - Downtown,C02,Electronics,284,24140.0,0
+L0123,2026-06,S01,Store A - Downtown,C03,Apparel,923,22152.0,0
+L0124,2026-06,S01,Store A - Downtown,C04,Home Goods,333,12654.0,0
+L0125,2026-06,S02,Store B - Riverside,C01,Grocery,2143,13929.5,0
+L0126,2026-06,S02,Store B - Riverside,C02,Electronics,242,20570.0,0
+L0127,2026-06,S02,Store B - Riverside,C03,Apparel,672,16128.0,0
+L0128,2026-06,S02,Store B - Riverside,C04,Home Goods,371,14098.0,2
+L0129,2026-06,S03,Store C - Hillcrest,C01,Grocery,1901,12356.5,1
+L0130,2026-06,S03,Store C - Hillcrest,C02,Electronics,254,21590.0,1
+L0131,2026-06,S03,Store C - Hillcrest,C03,Apparel,692,16608.0,0
+L0132,2026-06,S03,Store C - Hillcrest,C04,Home Goods,400,15200.0,1
+L0133,2026-06,S04,Store D - Eastgate,C01,Grocery,1287,8365.5,8
+L0134,2026-06,S04,Store D - Eastgate,C02,Electronics,213,18105.0,7
+L0135,2026-06,S04,Store D - Eastgate,C03,Apparel,637,15288.0,5
+L0136,2026-06,S04,Store D - Eastgate,C04,Home Goods,321,12198.0,7
+L0137,2026-06,S05,Store E - Westfield,C01,Grocery,2223,14449.5,1
+L0138,2026-06,S05,Store E - Westfield,C02,Electronics,283,24055.0,0
+L0139,2026-06,S05,Store E - Westfield,C03,Apparel,699,16776.0,2
+L0140,2026-06,S05,Store E - Westfield,C04,Home Goods,325,12350.0,2
+L0141,2026-06,S06,Store F - Lakeside,C01,Grocery,3564,23166.0,0
+L0142,2026-06,S06,Store F - Lakeside,C02,Electronics,482,40970.0,1
+L0143,2026-06,S06,Store F - Lakeside,C03,Apparel,1192,28608.0,1
+L0144,2026-06,S06,Store F - Lakeside,C04,Home Goods,596,22648.0,1

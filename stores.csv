@@ -1,0 +1,7 @@
+Store_ID,Store,Region,Store_Format,Store_Sqft
+S01,Store A - Downtown,North,Flagship,18500
+S02,Store B - Riverside,North,Standard,15200
+S03,Store C - Hillcrest,South,Standard,14800
+S04,Store D - Eastgate,South,Standard,16000
+S05,Store E - Westfield,West,Standard,15500
+S06,Store F - Lakeside,West,Standard,21000
